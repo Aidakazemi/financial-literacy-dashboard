@@ -2,7 +2,7 @@
   "meta": {
     "title": "U.S. Personal Financial Literacy Dashboard",
     "description": "Research-grade data on financial literacy, fragility, wealth gaps, and resource access across American households.",
-    "last_updated": "2026-12-06T14:55:54Z",
+    "last_updated": "2026-12-13T20:39:59Z",
     "sources": [
       "FINRA Foundation National Financial Capability Study (NFCS) 2009\u20132024",
       "Federal Reserve Survey of Consumer Finances (SCF) 2022",
@@ -19,7 +19,7 @@
     "annual_cost_financial_illiteracy_usd_bn": 415,
     "pct_overspending_income_2024": 34,
     "pct_pay_only_min_credit_card": 20,
-    "updated_at": "2026-12-06T14:55:54Z"
+    "updated_at": "2026-12-13T20:39:59Z"
   },
   "literacy_over_time": {
     "source": "FINRA Foundation National Financial Capability Study (NFCS), 2009\u20132024",
@@ -1136,10 +1136,6 @@
       "series_id": "TOTALSL",
       "observations": [
         {
-          "date": "2020-02-01",
-          "value": 4185098.21
-        },
-        {
           "date": "2020-03-01",
           "value": 4169625.96
         },
@@ -1409,51 +1405,55 @@
         },
         {
           "date": "2025-10-01",
-          "value": 5079870.07
+          "value": 5079866.39
         },
         {
           "date": "2025-11-01",
-          "value": 5083206.98
+          "value": 5083199.61
         },
         {
           "date": "2025-12-01",
-          "value": 5098820.78
+          "value": 5098809.79
         },
         {
           "date": "2026-01-01",
-          "value": 5103279.23
+          "value": 5103268.16
         },
         {
           "date": "2026-02-01",
-          "value": 5110557.56
+          "value": 5110546.5
         },
         {
           "date": "2026-03-01",
-          "value": 5131428.88
+          "value": 5131417.85
         },
         {
           "date": "2026-04-01",
-          "value": 5152692.28
+          "value": 5152683.08
         },
         {
           "date": "2026-05-01",
-          "value": 5155910.75
+          "value": 5155903.27
         },
         {
           "date": "2026-06-01",
-          "value": 5170754.93
+          "value": 5170776.76
         },
         {
           "date": "2026-07-01",
-          "value": 5188386.46
+          "value": 5184882.84
         },
         {
           "date": "2026-08-01",
-          "value": 5196577.36
+          "value": 5192150.08
         },
         {
           "date": "2026-09-01",
-          "value": 5224415.99
+          "value": 5218244.56
+        },
+        {
+          "date": "2026-10-01",
+          "value": 5224398.15
         }
       ]
     },
@@ -1959,10 +1959,6 @@
       "series_id": "CPIAUCSL",
       "observations": [
         {
-          "date": "2020-03-01",
-          "value": 258.076
-        },
-        {
           "date": "2020-04-01",
           "value": 256.032
         },
@@ -2273,6 +2269,10 @@
         {
           "date": "2026-10-01",
           "value": 337.476
+        },
+        {
+          "date": "2026-11-01",
+          "value": 337.196
         }
       ]
     },
